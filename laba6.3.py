@@ -42,7 +42,7 @@ def sum_main_diagonal(matrix):
     return total
 
 # Чтение матрицы из файла
-fi = open("lab6_5.txt", "rt")
+fi = open("laba6_5.txt", "rt")
 
 # Пропуск заголовка
 fi.readline()  # # Квадратная матрица 4x4
@@ -97,4 +97,4 @@ fo.write("Сумма элементов главной диагонали нов
 
 fo.close()
 
-print("Результаты записаны в файл lab6_5_out.txt")
+print("Результаты записаны в файл laba6_5_out.txt")
